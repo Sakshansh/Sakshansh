@@ -14,7 +14,7 @@
 <table>
 <tr>
 <td colspan="2">
-<h3>Hey there! I'm Sakshanshu 👋</h3>
+<h3>sakshanshu.</h3>
 </td>
 </tr>
 <tr>
