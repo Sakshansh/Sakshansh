@@ -20,11 +20,11 @@
 <tr>
 <td width="68%" valign="top">
 
-**CS Undergrad @ KIET Deemed to be University** (Class of 2030)
+**CS Undergrad** @ KIET Deemed to be University
 
-I'm based in Ghaziabad, India, and I love building things for the web and digging into how AI actually works, including where it goes wrong.
+Ghaziabad, India
 
-Right now I'm building **[Zoryx](https://github.com/Sakshansh/zoryx)**, a local hallucination scanner that catches an LLM contradicting itself, and grinding **DSA in C++**. Next up: backend + databases to go full stack, and open-source contributions on the road to **Google Summer of Code 2027**. 🚀
+Web · AI · Code
 
 </td>
 <td width="32%" align="center" valign="middle">
@@ -92,13 +92,6 @@ A simple dice-rolling iOS app.
 </td>
 </tr>
 </table>
-
-### 📈 Right now
-
-- 🧠 Grinding **DSA in C++**
-- 🗄️ Learning **backend + databases** to go full stack
-- 🤖 Exploring **ML** with college clubs
-- 🌌 Long-term: AI, space tech, and building my own startup
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
