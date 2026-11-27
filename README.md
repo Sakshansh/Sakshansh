@@ -6,7 +6,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/sakshanshukumar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:sakshanshus@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://letterboxd.com/sakshanshu/"><img src="https://img.shields.io/badge/Letterboxd-202830?style=for-the-badge&logo=letterboxd&logoColor=00E054"/></a>
 </p>
 
 ---
@@ -15,7 +14,6 @@
 - 🎓 B.Tech Computer Science @ **KIET Deemed to be University** (2026–2030)
 - 🔭 Currently building **full-stack web projects** and getting into **AI/ML**
 - 🎯 Goal: **Google Summer of Code 2027**, so open-source contributions are coming
-- 🎬 Movie nerd. That's why I built a [movie search & recommendation site](https://github.com/Sakshansh/movie-website)
 - 🌌 Long-term interests: AI, space tech, building my own startup
 
 ### 🛠️ Tech I work with
