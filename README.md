@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Cosmic fluid-art banner"/>
+  <img src="assets/banner.png" width="100%" alt="Monochrome fluid-art banner"/>
 </p>
 
 <table align="center">
 <tr><td align="center">
-  <a href="https://www.linkedin.com/in/sakshanshukumar/"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMyIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjQuNSIgeT0iOS41IiB3aWR0aD0iMy40IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMGQxMTE3Ii8%2BPGNpcmNsZSBjeD0iNi4yIiBjeT0iNS45IiByPSIyIiBmaWxsPSIjMGQxMTE3Ii8%2BPHBhdGggZD0iTTEwLjUgOS41aDMuMnYxLjVjLjYtMSAxLjgtMS44IDMuNC0xLjggMi43IDAgMy40IDEuNyAzLjQgNC4zdjZoLTMuNHYtNS4zYzAtMS4zLS4zLTIuMy0xLjYtMi4zcy0xLjcgMS0xLjcgMi4zdjUuM2gtMy4zeiIgZmlsbD0iIzBkMTExNyIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"/></a>
-  <a href="mailto:sakshanshus@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://sakshansh.github.io/movie-website/"><img src="https://img.shields.io/badge/MOVIE_SITE-0d1117?style=for-the-badge&logo=themoviedatabase&logoColor=white" alt="Movie site (live)"/></a>
-  <a href="https://github.com/Sakshansh/zoryx"><img src="https://img.shields.io/badge/ZORYX-0d1117?style=for-the-badge&logo=ollama&logoColor=white" alt="Zoryx"/></a>
+  <a href="https://www.linkedin.com/in/sakshanshukumar/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMyIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjQuNSIgeT0iOS41IiB3aWR0aD0iMy40IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMGQxMTE3Ii8%2BPGNpcmNsZSBjeD0iNi4yIiBjeT0iNS45IiByPSIyIiBmaWxsPSIjMGQxMTE3Ii8%2BPHBhdGggZD0iTTEwLjUgOS41aDMuMnYxLjVjLjYtMSAxLjgtMS44IDMuNC0xLjggMi43IDAgMy40IDEuNyAzLjQgNC4zdjZoLTMuNHYtNS4zYzAtMS4zLS4zLTIuMy0xLjYtMi4zcy0xLjcgMS0xLjcgMi4zdjUuM2gtMy4zeiIgZmlsbD0iIzBkMTExNyIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"/></a>
+  <a href="mailto:sakshanshus@gmail.com"><img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Gmail"/></a>
+  <a href="https://sakshansh.github.io/movie-website/"><img src="https://img.shields.io/badge/MOVIE_SITE-000000?style=for-the-badge&logo=themoviedatabase&logoColor=white&labelColor=000000" alt="Movie site (live)"/></a>
+  <a href="https://github.com/Sakshansh/zoryx"><img src="https://img.shields.io/badge/ZORYX-000000?style=for-the-badge&logo=ollama&logoColor=white&labelColor=000000" alt="Zoryx"/></a>
 </td></tr>
 </table>
 
@@ -28,7 +28,7 @@ Right now I'm building **[Zoryx](https://github.com/Sakshansh/zoryx)**, a local 
 
 </td>
 <td width="32%" align="center" valign="middle">
-  <img src="assets/planet.svg" width="200" alt="Ringed planet"/>
+  <img src="assets/planet.svg" width="200" alt="Monochrome ringed planet"/>
 </td>
 </tr>
 </table>
@@ -38,7 +38,18 @@ Right now I'm building **[Zoryx](https://github.com/Sakshansh/zoryx)**, a local 
 ### 🛠️ Tech I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,flask,pytorch,js,html,css,swift,git,github,vscode&theme=dark" alt="C++, C, Python, Flask, PyTorch, JavaScript, HTML, CSS, Swift, Git, GitHub, VS Code"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-111111?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+  <img src="https://img.shields.io/badge/PYTHON-111111?style=for-the-badge&logo=python&logoColor=white" alt="PYTHON"/>
+  <img src="https://img.shields.io/badge/FLASK-111111?style=for-the-badge&logo=flask&logoColor=white" alt="FLASK"/>
+  <img src="https://img.shields.io/badge/PYTORCH-111111?style=for-the-badge&logo=pytorch&logoColor=white" alt="PYTORCH"/>
+  <img src="https://img.shields.io/badge/JAVASCRIPT-111111?style=for-the-badge&logo=javascript&logoColor=white" alt="JAVASCRIPT"/>
+  <img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS-111111?style=for-the-badge&logo=css&logoColor=white" alt="CSS"/>
+  <img src="https://img.shields.io/badge/SWIFT-111111?style=for-the-badge&logo=swift&logoColor=white" alt="SWIFT"/>
+  <img src="https://img.shields.io/badge/GIT-111111?style=for-the-badge&logo=git&logoColor=white" alt="GIT"/>
+  <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white" alt="GITHUB"/>
+  <img src="https://img.shields.io/badge/VS_CODE-111111?style=for-the-badge" alt="VS CODE"/>
 </p>
 
 ### 📌 Featured projects
