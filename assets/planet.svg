@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+<defs>
+  <radialGradient id="body" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#ffe9f3"/><stop offset=".35" stop-color="#e8b9d9"/><stop offset=".7" stop-color="#9c7bc9"/><stop offset="1" stop-color="#3b2a63"/></radialGradient>
+  <linearGradient id="ring" x1="0" x2="1"><stop offset="0" stop-color="#ff4b3a"/><stop offset=".2" stop-color="#ffb13d"/><stop offset=".4" stop-color="#fff07a"/><stop offset=".6" stop-color="#4fd18b"/><stop offset=".8" stop-color="#3fa4ff"/><stop offset="1" stop-color="#b25bff"/></linearGradient>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+  <clipPath id="top"><rect x="0" y="0" width="300" height="150"/></clipPath>
+  <clipPath id="bottom"><rect x="0" y="150" width="300" height="150"/></clipPath>
+</defs>
+<g transform="rotate(-22 150 150)">
+  <ellipse cx="150" cy="150" rx="132" ry="34" fill="none" stroke="url(#ring)" stroke-width="12" opacity=".5" filter="url(#glow)" clip-path="url(#top)"/>
+  <ellipse cx="150" cy="150" rx="132" ry="34" fill="none" stroke="url(#ring)" stroke-width="9" clip-path="url(#top)"/>
+  <ellipse cx="150" cy="150" rx="112" ry="26" fill="none" stroke="url(#ring)" stroke-width="3" opacity=".7" clip-path="url(#top)"/>
+</g>
+<circle cx="150" cy="150" r="78" fill="url(#body)"/>
+<path d="M78,128 Q150,112 222,128 M74,150 Q150,138 226,150 M80,174 Q150,166 220,176" stroke="#fff" stroke-opacity=".18" stroke-width="6" fill="none"/>
+<g transform="rotate(-22 150 150)">
+  <ellipse cx="150" cy="150" rx="132" ry="34" fill="none" stroke="url(#ring)" stroke-width="12" opacity=".5" filter="url(#glow)" clip-path="url(#bottom)"/>
+  <ellipse cx="150" cy="150" rx="132" ry="34" fill="none" stroke="url(#ring)" stroke-width="9" clip-path="url(#bottom)"/>
+  <ellipse cx="150" cy="150" rx="112" ry="26" fill="none" stroke="url(#ring)" stroke-width="3" opacity=".7" clip-path="url(#bottom)"/>
+</g>
+</svg>
