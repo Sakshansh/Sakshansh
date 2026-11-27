@@ -12,7 +12,7 @@
 ---
 
 ### 🚀 About me
-- 🎓 B.Tech Computer Science @ **KIET Group of Institutions** (2026–2030)
+- 🎓 B.Tech Computer Science @ **KIET Deemed to be University** (2026–2030)
 - 🔭 Currently building **full-stack web projects** and getting into **AI/ML**
 - 🎯 Goal: **Google Summer of Code 2027**, so open-source contributions are coming
 - 🎬 Movie nerd. That's why I built a [movie search & recommendation site](https://github.com/Sakshansh/movie-website)
